@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trash Can Cleaning Service – Kingman, Arizona</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Professional trash can pressure washing and sanitizing services in Kingman, Arizona. Ran by local high schoolers. Text only: 928-419-1041."
+  />
+  <style>
+    :root {
+      --green: #1b8a5a;
+      --dark: #1f2933;
+      --light: #f5f7fa;
+      --accent: #0ea5e9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background: #ffffff;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--green), var(--accent));
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header .wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    header h1 {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    header .contact {
+      text-align: right;
+      font-size: 0.9rem;
+    }
+
+    header .contact strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr);
+      gap: 2rem;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .hero-text h2 {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--dark);
+    }
+
+    .hero-text h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+      color: #e5f9ff;
+      background: var(--green);
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .hero-text p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      color: var(--green);
+      background: #e6f7f0;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .badge span {
+      font-size: 1.1rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: #ffffff;
+      border: none;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+      transition: transform 0.1s ease, box-shadow 0.1s ease,
+        background 0.1s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+      background: #15724a;
+    }
+
+    .btn-primary span {
+      font-size: 1.1rem;
+    }
+
+    .cta-note {
+      font-size: 0.9rem;
+      color: #4b5563;
+    }
+
+    .hero-card {
+      background: var(--light);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+      border: 1px solid #e5e7eb;
+    }
+
+    .hero-card h4 {
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      color: var(--dark);
+    }
+
+    .hero-card ul {
+      list-style: none;
+      margin-left: 0;
+    }
+
+    .hero-card li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    .hero-card li span {
+      color: var(--green);
+      font-weight: 700;
+      margin-top: 0.1rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.75rem;
+      color: var(--dark);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+
+    .list {
+      background: var(--light);
+      border-radius: 0.9rem;
+      padding: 1.25rem 1.4rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .list h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .list ul {
+      list-style: none;
+    }
+
+    .list li {
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .list li::before {
+      content: "•";
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .benefit-card {
+      border-radius: 0.9rem;
+      border: 1px solid #e5e7eb;
+      padding: 1rem 1.1rem;
+      background: #ffffff;
+    }
+
+    .benefit-card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+      color: var(--green);
+    }
+
+    .benefit-card p {
+      font-size: 0.95rem;
+    }
+
+    .contact-section {
+      background: var(--light);
+      border-radius: 1rem;
+      padding: 1.5rem 1.4rem;
+      border: 1px solid #e5e7eb;
+    }
+
+    .contact-section p {
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .phone {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--green);
+      margin: 0.4rem 0;
+    }
+
+    .disclaimer {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      border-top: 1px solid #e5e7eb;
+      padding: 1rem 1.5rem 1.5rem;
+      font-size: 0.85rem;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .two-col {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      header .wrap {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      header .contact {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Trash Can Cleaning Service – Kingman, Arizona</h1>
+      <div class="contact">
+        <strong>Text Only: 928-419-1041</strong>
+        <span>Professional trash can pressure washing &amp; sanitizing</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <div class="badge">
+          <span>🧼</span>
+          <span>Ran by local high schoolers in Kingman, AZ</span>
+        </div>
+        <h2>Professional Trash Can Cleaning &amp; Sanitizing</h2>
+        <p>
+          We provide trash can pressure washing and sanitizing services in Kingman, Arizona.
+          Using professional-grade equipment and cleaners, we remove built-up grime, bacteria,
+          and nasty odors from your cans so your home and driveway stay cleaner and fresher.
+        </p>
+        <h3>Text us to schedule your next cleaning</h3>
+        <div class="cta-row">
+          <a class="btn-primary" href="sms:9284191041">
+            <span>📱</span>
+            <span>Text to Book: 928-419-1041</span>
+          </a>
+          <div class="cta-note">
+            Text only • Fast replies • Local Kingman students
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h4>What We Do</h4>
+        <ul>
+          <li>
+            <span>✓</span>
+            <div>Use professional-grade degreasers and high-pressure washing equipment.</div>
+          </li>
+          <li>
+            <span>✓</span>
+            <div>Sanitize cans to help reduce germs and odor-causing bacteria.</div>
+          </li>
+          <li>
+            <span>✓</span>
+            <div>Remove stuck-on garbage residue, grease, and grime buildup.</div>
+          </li>
+          <li>
+            <span>✓</span>
+            <div>Rinse away mold, mildew, dirt, and stains.</div>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section>
+      <h2>Our Cleaning Process</h2>
+      <div class="two-col">
+        <div class="list">
+          <h3>We help remove:</h3>
+          <ul>
+            <li>Stuck-on garbage residue</li>
+            <li>Grease and grime buildup</li>
+            <li>Odor-causing bacteria</li>
+            <li>Mold and mildew</li>
+            <li>Dirt and stains</li>
+          </ul>
+        </div>
+        <div class="list">
+          <h3>How we clean:</h3>
+          <ul>
+            <li>Pre-rinse and inspect your trash cans</li>
+            <li>Apply professional-grade degreasers</li>
+            <li>High-pressure hot water cleaning</li>
+            <li>Sanitizing rinse to help reduce germs</li>
+            <li>Final rinse and tidy-up around the cans</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Benefits of Trash Can Cleaning</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <h3>Removes Bad Odors</h3>
+          <p>
+            Pressure washing helps eliminate foul smells caused by garbage buildup and bacteria,
+            so your garage or side yard smells fresher.
+          </p>
+        </div>
+        <div class="benefit-card">
+          <h3>Helps Reduce Germs &amp; Bacteria</h3>
+          <p>
+            Cleaning and sanitizing trash cans helps create a cleaner environment around your
+            property and where you store your cans.
+          </p>
+        </div>
+        <div class="benefit-card">
+          <h3>Helps Prevent Pests</h3>
+          <p>
+            Clean trash cans are less likely to attract flies, maggots, ants, and rodents that
+            are drawn to old food and residue.
+          </p>
+        </div>
+        <div class="benefit-card">
+          <h3>Improves Appearance</h3>
+          <p>
+            A clean trash can helps your property look more maintained and less messy, especially
+            around driveways and garages.
+          </p>
+        </div>
+        <div class="benefit-card">
+          <h3>Protects Your Property</h3>
+          <p>
+            Removing leaking residue and buildup helps reduce stains and sticky messes around
+            your cans, garage, and driveway.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Text to Schedule a Cleaning</h2>
+      <p>
+        Ready for cleaner, better-smelling trash cans? Send us a text with your name, address in
+        Kingman, and how many cans you’d like cleaned. We’ll reply with available times and pricing.
+      </p>
+      <p class="phone">Text Only: 928-419-1041</p>
+      <p class="disclaimer">
+        This service is proudly ran by local high schoolers in Kingman, Arizona.  
+        We focus on being reliable, respectful, and keeping your property looking its best.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Trash Can Cleaning Service – Kingman, Arizona.
+    Ran by local high schoolers. Text only: 928-419-1041.
+  </footer>
+
+  <script>
+    // Simple script to keep the year up to date
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
